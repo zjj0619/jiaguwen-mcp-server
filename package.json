@@ -1,0 +1,38 @@
+{
+  "name": "jiaguwen-mcp-server",
+  "version": "1.0.0",
+  "description": "甲骨文MCP服务器 - 提供甲骨文识别、解析和研究功能",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "mcp",
+    "oracle-bone",
+    "jiaguwen",
+    "chinese-history",
+    "archaeology"
+  ],
+  "author": "甲骨文研究团队",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "axios": "^1.6.0",
+    "sharp": "^0.33.0",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/jiaguwen-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/jiaguwen-mcp-server/issues"
+  },
+  "homepage": "https://github.com/your-username/jiaguwen-mcp-server#readme"
+}
